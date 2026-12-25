@@ -292,7 +292,6 @@
 [/027zikao.com/]https://doh.pub/dns-query tls://dot.pub
 [/027zpw.com/]https://doh.pub/dns-query tls://dot.pub
 [/028-xhxgt.com/]https://doh.pub/dns-query tls://dot.pub
-[/0289kh1448.xin/]https://doh.pub/dns-query tls://dot.pub
 [/028csc.com/]https://doh.pub/dns-query tls://dot.pub
 [/028desite.com/]https://doh.pub/dns-query tls://dot.pub
 [/028f.com/]https://doh.pub/dns-query tls://dot.pub
@@ -895,7 +894,6 @@
 [/0leb5s268.xin/]https://doh.pub/dns-query tls://dot.pub
 [/0lircg1235.xin/]https://doh.pub/dns-query tls://dot.pub
 [/0m7eaq04292.xin/]https://doh.pub/dns-query tls://dot.pub
-[/0mbvyf1437.xin/]https://doh.pub/dns-query tls://dot.pub
 [/0me14c18373.xin/]https://doh.pub/dns-query tls://dot.pub
 [/0mfqi124198.xin/]https://doh.pub/dns-query tls://dot.pub
 [/0mk9ht2449.xin/]https://doh.pub/dns-query tls://dot.pub
@@ -3867,7 +3865,6 @@
 [/3dmgame.net/]https://doh.pub/dns-query tls://dot.pub
 [/3dmjiasu.com/]https://doh.pub/dns-query tls://dot.pub
 [/3dmomoda.com/]https://doh.pub/dns-query tls://dot.pub
-[/3dmxku.com/]https://doh.pub/dns-query tls://dot.pub
 [/3doe.com/]https://doh.pub/dns-query tls://dot.pub
 [/3dsjw.com/]https://doh.pub/dns-query tls://dot.pub
 [/3dsnail.com/]https://doh.pub/dns-query tls://dot.pub
@@ -4243,7 +4240,6 @@
 [/45inst.com/]https://doh.pub/dns-query tls://dot.pub
 [/45io.com/]https://doh.pub/dns-query tls://dot.pub
 [/45it.com/]https://doh.pub/dns-query tls://dot.pub
-[/45ns.com/]https://doh.pub/dns-query tls://dot.pub
 [/45r.com/]https://doh.pub/dns-query tls://dot.pub
 [/45te.com/]https://doh.pub/dns-query tls://dot.pub
 [/45win.com/]https://doh.pub/dns-query tls://dot.pub
@@ -4877,7 +4873,6 @@
 [/51quzhe.com/]https://doh.pub/dns-query tls://dot.pub
 [/51race.com/]https://doh.pub/dns-query tls://dot.pub
 [/51rc.com/]https://doh.pub/dns-query tls://dot.pub
-[/51read.site/]https://doh.pub/dns-query tls://dot.pub
 [/51recovery.com/]https://doh.pub/dns-query tls://dot.pub
 [/51rencai.com/]https://doh.pub/dns-query tls://dot.pub
 [/51render.com/]https://doh.pub/dns-query tls://dot.pub
@@ -6583,7 +6578,6 @@
 [/7172737.com/]https://doh.pub/dns-query tls://dot.pub
 [/7176.com/]https://doh.pub/dns-query tls://dot.pub
 [/717c.com/]https://doh.pub/dns-query tls://dot.pub
-[/717down.com/]https://doh.pub/dns-query tls://dot.pub
 [/71908.com/]https://doh.pub/dns-query tls://dot.pub
 [/7192.com/]https://doh.pub/dns-query tls://dot.pub
 [/719400.com/]https://doh.pub/dns-query tls://dot.pub
@@ -7017,7 +7011,6 @@
 [/7yylucky.com/]https://doh.pub/dns-query tls://dot.pub
 [/7yz.com/]https://doh.pub/dns-query tls://dot.pub
 [/7yzone.com/]https://doh.pub/dns-query tls://dot.pub
-[/7z4bz6e2cp.world/]https://doh.pub/dns-query tls://dot.pub
 [/7zhan.com/]https://doh.pub/dns-query tls://dot.pub
 [/7zkj.com/]https://doh.pub/dns-query tls://dot.pub
 [/7zm.com/]https://doh.pub/dns-query tls://dot.pub
@@ -7220,7 +7213,6 @@
 [/848.tv/]https://doh.pub/dns-query tls://dot.pub
 [/849558.com/]https://doh.pub/dns-query tls://dot.pub
 [/84ke.com/]https://doh.pub/dns-query tls://dot.pub
-[/84ktv.com/]https://doh.pub/dns-query tls://dot.pub
 [/84ny.com/]https://doh.pub/dns-query tls://dot.pub
 [/850718.xyz/]https://doh.pub/dns-query tls://dot.pub
 [/85229666.com/]https://doh.pub/dns-query tls://dot.pub
@@ -7970,6 +7962,7 @@
 [/95081.com/]https://doh.pub/dns-query tls://dot.pub
 [/950901.com/]https://doh.pub/dns-query tls://dot.pub
 [/95095.com/]https://doh.pub/dns-query tls://dot.pub
+[/950k835945.cc/]https://doh.pub/dns-query tls://dot.pub
 [/95105105.com/]https://doh.pub/dns-query tls://dot.pub
 [/95105369.com/]https://doh.pub/dns-query tls://dot.pub
 [/95105555.com/]https://doh.pub/dns-query tls://dot.pub
@@ -8542,8 +8535,6 @@
 [/a5j.cc/]https://doh.pub/dns-query tls://dot.pub
 [/a5lt.com/]https://doh.pub/dns-query tls://dot.pub
 [/a5xiazai.com/]https://doh.pub/dns-query tls://dot.pub
-[/a6api.com/]https://doh.pub/dns-query tls://dot.pub
-[/a6api.vip/]https://doh.pub/dns-query tls://dot.pub
 [/a6h8.com/]https://doh.pub/dns-query tls://dot.pub
 [/a700in.ren/]https://doh.pub/dns-query tls://dot.pub
 [/a766.com/]https://doh.pub/dns-query tls://dot.pub
@@ -9677,7 +9668,6 @@
 [/aier0771.com/]https://doh.pub/dns-query tls://dot.pub
 [/aier0775.com/]https://doh.pub/dns-query tls://dot.pub
 [/aierchina.com/]https://doh.pub/dns-query tls://dot.pub
-[/aierfano.com/]https://doh.pub/dns-query tls://dot.pub
 [/aierhb.com/]https://doh.pub/dns-query tls://dot.pub
 [/aierhs.com/]https://doh.pub/dns-query tls://dot.pub
 [/aierlz.com/]https://doh.pub/dns-query tls://dot.pub
@@ -9889,7 +9879,6 @@
 [/aiqianxq.com/]https://doh.pub/dns-query tls://dot.pub
 [/aiqibaba.com/]https://doh.pub/dns-query tls://dot.pub
 [/aiqicha.com/]https://doh.pub/dns-query tls://dot.pub
-[/aiqiche.com/]https://doh.pub/dns-query tls://dot.pub
 [/aiqin.com/]https://doh.pub/dns-query tls://dot.pub
 [/aiqisoft.com/]https://doh.pub/dns-query tls://dot.pub
 [/aiqiye.cc/]https://doh.pub/dns-query tls://dot.pub
@@ -10997,7 +10986,6 @@
 [/annhe.net/]https://doh.pub/dns-query tls://dot.pub
 [/anniekids.net/]https://doh.pub/dns-query tls://dot.pub
 [/annil.com/]https://doh.pub/dns-query tls://dot.pub
-[/annoron.com/]https://doh.pub/dns-query tls://dot.pub
 [/annto.com/]https://doh.pub/dns-query tls://dot.pub
 [/annuoxun.com/]https://doh.pub/dns-query tls://dot.pub
 [/anoah.com/]https://doh.pub/dns-query tls://dot.pub
@@ -11157,7 +11145,6 @@
 [/anyelse.com/]https://doh.pub/dns-query tls://dot.pub
 [/anyew.com/]https://doh.pub/dns-query tls://dot.pub
 [/anyforprint.com/]https://doh.pub/dns-query tls://dot.pub
-[/anyforweb.com/]https://doh.pub/dns-query tls://dot.pub
 [/anygame.info/]https://doh.pub/dns-query tls://dot.pub
 [/anyihua.com/]https://doh.pub/dns-query tls://dot.pub
 [/anyimai.com/]https://doh.pub/dns-query tls://dot.pub
@@ -11945,7 +11932,6 @@
 [/ataokeji.com/]https://doh.pub/dns-query tls://dot.pub
 [/atatech.org/]https://doh.pub/dns-query tls://dot.pub
 [/atats.shop/]https://doh.pub/dns-query tls://dot.pub
-[/atbug.com/]https://doh.pub/dns-query tls://dot.pub
 [/atc-sh.com/]https://doh.pub/dns-query tls://dot.pub
 [/atcc360.com/]https://doh.pub/dns-query tls://dot.pub
 [/atchip.com/]https://doh.pub/dns-query tls://dot.pub
@@ -13451,7 +13437,6 @@
 [/bbaod.com/]https://doh.pub/dns-query tls://dot.pub
 [/bbaqw.com/]https://doh.pub/dns-query tls://dot.pub
 [/bbb1415.com/]https://doh.pub/dns-query tls://dot.pub
-[/bbbaaa.com/]https://doh.pub/dns-query tls://dot.pub
 [/bbbao.com/]https://doh.pub/dns-query tls://dot.pub
 [/bbbcdns.com/]https://doh.pub/dns-query tls://dot.pub
 [/bbbtgo.com/]https://doh.pub/dns-query tls://dot.pub
@@ -15537,7 +15522,6 @@
 [/blackbirdsport.com/]https://doh.pub/dns-query tls://dot.pub
 [/blackdir.com/]https://doh.pub/dns-query tls://dot.pub
 [/blackdragon.com/]https://doh.pub/dns-query tls://dot.pub
-[/blackeep.com/]https://doh.pub/dns-query tls://dot.pub
 [/blackh4t.org/]https://doh.pub/dns-query tls://dot.pub
 [/blackint3.com/]https://doh.pub/dns-query tls://dot.pub
 [/blackluxury.com/]https://doh.pub/dns-query tls://dot.pub
@@ -16397,7 +16381,6 @@
 [/btclass.net/]https://doh.pub/dns-query tls://dot.pub
 [/btcqingbao.com/]https://doh.pub/dns-query tls://dot.pub
 [/btcside.com/]https://doh.pub/dns-query tls://dot.pub
-[/btcwatch.com/]https://doh.pub/dns-query tls://dot.pub
 [/btcxue.com/]https://doh.pub/dns-query tls://dot.pub
 [/btd56.com/]https://doh.pub/dns-query tls://dot.pub
 [/btdair.com/]https://doh.pub/dns-query tls://dot.pub
@@ -17019,7 +17002,6 @@
 [/c4006.com/]https://doh.pub/dns-query tls://dot.pub
 [/c4008.com/]https://doh.pub/dns-query tls://dot.pub
 [/c437dfd45f96b488.com/]https://doh.pub/dns-query tls://dot.pub
-[/c4752e8a51.vip/]https://doh.pub/dns-query tls://dot.pub
 [/c4d.live/]https://doh.pub/dns-query tls://dot.pub
 [/c4datc.com/]https://doh.pub/dns-query tls://dot.pub
 [/c4dcn.com/]https://doh.pub/dns-query tls://dot.pub
@@ -17386,7 +17368,6 @@
 [/cankao100.com/]https://doh.pub/dns-query tls://dot.pub
 [/cankaoshouce.com/]https://doh.pub/dns-query tls://dot.pub
 [/cankaoxiaoxi.com/]https://doh.pub/dns-query tls://dot.pub
-[/cankaoxx.com/]https://doh.pub/dns-query tls://dot.pub
 [/canlanjy.com/]https://doh.pub/dns-query tls://dot.pub
 [/canonpumps.com/]https://doh.pub/dns-query tls://dot.pub
 [/canpoint.net/]https://doh.pub/dns-query tls://dot.pub
@@ -18895,7 +18876,6 @@
 [/cgufo.com/]https://doh.pub/dns-query tls://dot.pub
 [/cguiw.com/]https://doh.pub/dns-query tls://dot.pub
 [/cgutech.com/]https://doh.pub/dns-query tls://dot.pub
-[/cgvoo.com/]https://doh.pub/dns-query tls://dot.pub
 [/cgwang.com/]https://doh.pub/dns-query tls://dot.pub
 [/cgwenjian.com/]https://doh.pub/dns-query tls://dot.pub
 [/cgwic.com/]https://doh.pub/dns-query tls://dot.pub
@@ -20769,7 +20749,6 @@
 [/chinese-no1.com/]https://doh.pub/dns-query tls://dot.pub
 [/chinese315.org/]https://doh.pub/dns-query tls://dot.pub
 [/chineseacc.com/]https://doh.pub/dns-query tls://dot.pub
-[/chineseafs.org/]https://doh.pub/dns-query tls://dot.pub
 [/chineseall.com/]https://doh.pub/dns-query tls://dot.pub
 [/chinesechip.com/]https://doh.pub/dns-query tls://dot.pub
 [/chinesecio.com/]https://doh.pub/dns-query tls://dot.pub
@@ -20877,7 +20856,6 @@
 [/chn-das.com/]https://doh.pub/dns-query tls://dot.pub
 [/chn0769.com/]https://doh.pub/dns-query tls://dot.pub
 [/chn112.com/]https://doh.pub/dns-query tls://dot.pub
-[/chnart.com/]https://doh.pub/dns-query tls://dot.pub
 [/chnau99999.com/]https://doh.pub/dns-query tls://dot.pub
 [/chnboxing.com/]https://doh.pub/dns-query tls://dot.pub
 [/chnbsg.com/]https://doh.pub/dns-query tls://dot.pub
@@ -24879,7 +24857,6 @@
 [/ctfile.net/]https://doh.pub/dns-query tls://dot.pub
 [/ctfmall.com/]https://doh.pub/dns-query tls://dot.pub
 [/ctfo.com/]https://doh.pub/dns-query tls://dot.pub
-[/ctftools.com/]https://doh.pub/dns-query tls://dot.pub
 [/ctfund.com/]https://doh.pub/dns-query tls://dot.pub
 [/ctgapp.com/]https://doh.pub/dns-query tls://dot.pub
 [/ctgcdn.biz/]https://doh.pub/dns-query tls://dot.pub
@@ -25637,7 +25614,6 @@
 [/dachkj.com/]https://doh.pub/dns-query tls://dot.pub
 [/dachuanchina.com/]https://doh.pub/dns-query tls://dot.pub
 [/dachuizichan.com/]https://doh.pub/dns-query tls://dot.pub
-[/dachun.tv/]https://doh.pub/dns-query tls://dot.pub
 [/dada114.net/]https://doh.pub/dns-query tls://dot.pub
 [/dada360.com/]https://doh.pub/dns-query tls://dot.pub
 [/dadaabc.com/]https://doh.pub/dns-query tls://dot.pub
@@ -26610,7 +26586,6 @@
 [/ddzui.com/]https://doh.pub/dns-query tls://dot.pub
 [/ddzuwu.com/]https://doh.pub/dns-query tls://dot.pub
 [/de-ele.com/]https://doh.pub/dns-query tls://dot.pub
-[/de-moe.org/]https://doh.pub/dns-query tls://dot.pub
 [/de-tencentclb.cloud/]https://doh.pub/dns-query tls://dot.pub
 [/de-tencentclb.com/]https://doh.pub/dns-query tls://dot.pub
 [/de-tencentclb.net/]https://doh.pub/dns-query tls://dot.pub
@@ -30728,7 +30703,6 @@
 [/emeok.com/]https://doh.pub/dns-query tls://dot.pub
 [/emepu.com/]https://doh.pub/dns-query tls://dot.pub
 [/emeratech.com/]https://doh.pub/dns-query tls://dot.pub
-[/emergencyexit.xyz/]https://doh.pub/dns-query tls://dot.pub
 [/emfuture.com/]https://doh.pub/dns-query tls://dot.pub
 [/eminsheng.com/]https://doh.pub/dns-query tls://dot.pub
 [/emjianshen.com/]https://doh.pub/dns-query tls://dot.pub
@@ -32992,7 +32966,6 @@
 [/firsunbioscience.com/]https://doh.pub/dns-query tls://dot.pub
 [/firwinds.site/]https://doh.pub/dns-query tls://dot.pub
 [/fiscan007.com/]https://doh.pub/dns-query tls://dot.pub
-[/fisdhu.com/]https://doh.pub/dns-query tls://dot.pub
 [/fish2bird.com/]https://doh.pub/dns-query tls://dot.pub
 [/fish3000.com/]https://doh.pub/dns-query tls://dot.pub
 [/fishcn.com/]https://doh.pub/dns-query tls://dot.pub
@@ -34526,7 +34499,6 @@
 [/fzjxr.com/]https://doh.pub/dns-query tls://dot.pub
 [/fzjxw.com/]https://doh.pub/dns-query tls://dot.pub
 [/fzkjg.com/]https://doh.pub/dns-query tls://dot.pub
-[/fzl7.com/]https://doh.pub/dns-query tls://dot.pub
 [/fzlawyers.net/]https://doh.pub/dns-query tls://dot.pub
 [/fzlft.com/]https://doh.pub/dns-query tls://dot.pub
 [/fzlizhi.net/]https://doh.pub/dns-query tls://dot.pub
@@ -35884,7 +35856,6 @@
 [/getquicker.net/]https://doh.pub/dns-query tls://dot.pub
 [/getrebuild.com/]https://doh.pub/dns-query tls://dot.pub
 [/getsays.com/]https://doh.pub/dns-query tls://dot.pub
-[/getsurfboard.com/]https://doh.pub/dns-query tls://dot.pub
 [/gettopacoustic.com/]https://doh.pub/dns-query tls://dot.pub
 [/getu.fun/]https://doh.pub/dns-query tls://dot.pub
 [/getui.com/]https://doh.pub/dns-query tls://dot.pub
@@ -38208,7 +38179,6 @@
 [/guwenxuexi.com/]https://doh.pub/dns-query tls://dot.pub
 [/guwu121.com/]https://doh.pub/dns-query tls://dot.pub
 [/guxiang.com/]https://doh.pub/dns-query tls://dot.pub
-[/guxunw.com/]https://doh.pub/dns-query tls://dot.pub
 [/guyizisha.com/]https://doh.pub/dns-query tls://dot.pub
 [/guyuehe.com/]https://doh.pub/dns-query tls://dot.pub
 [/guyuehome.com/]https://doh.pub/dns-query tls://dot.pub
@@ -41301,6 +41271,7 @@
 [/haoayi.xyz/]https://doh.pub/dns-query tls://dot.pub
 [/haobangni.com/]https://doh.pub/dns-query tls://dot.pub
 [/haobangscm.com/]https://doh.pub/dns-query tls://dot.pub
+[/haobird.site/]https://doh.pub/dns-query tls://dot.pub
 [/haobtc.com/]https://doh.pub/dns-query tls://dot.pub
 [/haocai.com/]https://doh.pub/dns-query tls://dot.pub
 [/haocaiqi.net/]https://doh.pub/dns-query tls://dot.pub
@@ -41965,7 +41936,6 @@
 [/hbrdt.com/]https://doh.pub/dns-query tls://dot.pub
 [/hbrebond.com/]https://doh.pub/dns-query tls://dot.pub
 [/hbriso.com/]https://doh.pub/dns-query tls://dot.pub
-[/hbrmhospital.com/]https://doh.pub/dns-query tls://dot.pub
 [/hbrsks.co/]https://doh.pub/dns-query tls://dot.pub
 [/hbrsks.net/]https://doh.pub/dns-query tls://dot.pub
 [/hbrsksw.com/]https://doh.pub/dns-query tls://dot.pub
@@ -42858,7 +42828,6 @@
 [/heweather.net/]https://doh.pub/dns-query tls://dot.pub
 [/hewebgl.com/]https://doh.pub/dns-query tls://dot.pub
 [/heweifurniture.com/]https://doh.pub/dns-query tls://dot.pub
-[/hewukeji.com/]https://doh.pub/dns-query tls://dot.pub
 [/hexaamc.com/]https://doh.pub/dns-query tls://dot.pub
 [/hexagonsemi.com/]https://doh.pub/dns-query tls://dot.pub
 [/hexchip.com/]https://doh.pub/dns-query tls://dot.pub
@@ -43277,7 +43246,6 @@
 [/hifi168.com/]https://doh.pub/dns-query tls://dot.pub
 [/hificat.com/]https://doh.pub/dns-query tls://dot.pub
 [/hifidiy.net/]https://doh.pub/dns-query tls://dot.pub
-[/hifime.net/]https://doh.pub/dns-query tls://dot.pub
 [/hifiok.com/]https://doh.pub/dns-query tls://dot.pub
 [/hifishuo.com/]https://doh.pub/dns-query tls://dot.pub
 [/hifiveai.com/]https://doh.pub/dns-query tls://dot.pub
@@ -44681,7 +44649,6 @@
 [/hotdb.com/]https://doh.pub/dns-query tls://dot.pub
 [/hoteamsoft.com/]https://doh.pub/dns-query tls://dot.pub
 [/hoteastday.com/]https://doh.pub/dns-query tls://dot.pub
-[/hotelbaijin.com/]https://doh.pub/dns-query tls://dot.pub
 [/hotelcis.com/]https://doh.pub/dns-query tls://dot.pub
 [/hotelgg.com/]https://doh.pub/dns-query tls://dot.pub
 [/hotelincn.com/]https://doh.pub/dns-query tls://dot.pub
@@ -45328,7 +45295,6 @@
 [/huacolor.com/]https://doh.pub/dns-query tls://dot.pub
 [/huada120.com/]https://doh.pub/dns-query tls://dot.pub
 [/huadachem.com/]https://doh.pub/dns-query tls://dot.pub
-[/huadan.com/]https://doh.pub/dns-query tls://dot.pub
 [/huadehyd.com/]https://doh.pub/dns-query tls://dot.pub
 [/huaderack.com/]https://doh.pub/dns-query tls://dot.pub
 [/huadian360.com/]https://doh.pub/dns-query tls://dot.pub
@@ -45626,7 +45592,6 @@
 [/huaqiaobang.com/]https://doh.pub/dns-query tls://dot.pub
 [/huaqidigital.com/]https://doh.pub/dns-query tls://dot.pub
 [/huaqin.com/]https://doh.pub/dns-query tls://dot.pub
-[/huaqinchi.com/]https://doh.pub/dns-query tls://dot.pub
 [/huaqingkeji.net/]https://doh.pub/dns-query tls://dot.pub
 [/huaqingtax.com/]https://doh.pub/dns-query tls://dot.pub
 [/huaqiu.com/]https://doh.pub/dns-query tls://dot.pub
@@ -45945,7 +45910,6 @@
 [/huichenglawyer.com/]https://doh.pub/dns-query tls://dot.pub
 [/huichengy.com/]https://doh.pub/dns-query tls://dot.pub
 [/huichewang.com/]https://doh.pub/dns-query tls://dot.pub
-[/huichongduo.com/]https://doh.pub/dns-query tls://dot.pub
 [/huichuangjialife.com/]https://doh.pub/dns-query tls://dot.pub
 [/huichuangzhanlan.com/]https://doh.pub/dns-query tls://dot.pub
 [/huida18.com/]https://doh.pub/dns-query tls://dot.pub
@@ -47552,7 +47516,6 @@
 [/iappsign.com/]https://doh.pub/dns-query tls://dot.pub
 [/iappstoday.com/]https://doh.pub/dns-query tls://dot.pub
 [/iapptry.com/]https://doh.pub/dns-query tls://dot.pub
-[/iars-wuhan.com/]https://doh.pub/dns-query tls://dot.pub
 [/iask-media.com/]https://doh.pub/dns-query tls://dot.pub
 [/iask.com/]https://doh.pub/dns-query tls://dot.pub
 [/iask.in/]https://doh.pub/dns-query tls://dot.pub
@@ -48614,7 +48577,6 @@
 [/ilinyi.net/]https://doh.pub/dns-query tls://dot.pub
 [/ilixiangguo.com/]https://doh.pub/dns-query tls://dot.pub
 [/iliyu.com/]https://doh.pub/dns-query tls://dot.pub
-[/illl.xyz/]https://doh.pub/dns-query tls://dot.pub
 [/ilmgq.com/]https://doh.pub/dns-query tls://dot.pub
 [/ilohas.com/]https://doh.pub/dns-query tls://dot.pub
 [/iloli.bid/]https://doh.pub/dns-query tls://dot.pub
@@ -50447,7 +50409,6 @@
 [/jc315.com/]https://doh.pub/dns-query tls://dot.pub
 [/jc35.com/]https://doh.pub/dns-query tls://dot.pub
 [/jc56.com/]https://doh.pub/dns-query tls://dot.pub
-[/jc615cezcq.world/]https://doh.pub/dns-query tls://dot.pub
 [/jc808.com/]https://doh.pub/dns-query tls://dot.pub
 [/jc85.com/]https://doh.pub/dns-query tls://dot.pub
 [/jc88.net/]https://doh.pub/dns-query tls://dot.pub
@@ -51504,7 +51465,6 @@
 [/jiejichengshi.com/]https://doh.pub/dns-query tls://dot.pub
 [/jiejing.fun/]https://doh.pub/dns-query tls://dot.pub
 [/jiekenmould.com/]https://doh.pub/dns-query tls://dot.pub
-[/jiekon.com/]https://doh.pub/dns-query tls://dot.pub
 [/jiekou.ltd/]https://doh.pub/dns-query tls://dot.pub
 [/jieku.com/]https://doh.pub/dns-query tls://dot.pub
 [/jielaigroup.com/]https://doh.pub/dns-query tls://dot.pub
@@ -52381,7 +52341,6 @@
 [/jiuyangongshe.com/]https://doh.pub/dns-query tls://dot.pub
 [/jiuyaowangluo.com/]https://doh.pub/dns-query tls://dot.pub
 [/jiuyejia.com/]https://doh.pub/dns-query tls://dot.pub
-[/jiuyew.com/]https://doh.pub/dns-query tls://dot.pub
 [/jiuyezhinan.com/]https://doh.pub/dns-query tls://dot.pub
 [/jiuyf.com/]https://doh.pub/dns-query tls://dot.pub
 [/jiuyi120.com/]https://doh.pub/dns-query tls://dot.pub
@@ -58280,7 +58239,6 @@
 [/letwind.com/]https://doh.pub/dns-query tls://dot.pub
 [/letwx.com/]https://doh.pub/dns-query tls://dot.pub
 [/leuok.com/]https://doh.pub/dns-query tls://dot.pub
-[/leux.net/]https://doh.pub/dns-query tls://dot.pub
 [/levcauto.com/]https://doh.pub/dns-query tls://dot.pub
 [/levect.com/]https://doh.pub/dns-query tls://dot.pub
 [/level8cases.com/]https://doh.pub/dns-query tls://dot.pub
@@ -58810,7 +58768,6 @@
 [/lih-invest.com/]https://doh.pub/dns-query tls://dot.pub
 [/lihang-expo.com/]https://doh.pub/dns-query tls://dot.pub
 [/lihaoshuyuan.com/]https://doh.pub/dns-query tls://dot.pub
-[/liheiat.xyz/]https://doh.pub/dns-query tls://dot.pub
 [/liheng1688.com/]https://doh.pub/dns-query tls://dot.pub
 [/lihengjh.com/]https://doh.pub/dns-query tls://dot.pub
 [/lihong.net/]https://doh.pub/dns-query tls://dot.pub
@@ -59369,7 +59326,6 @@
 [/liulixuexiao.com/]https://doh.pub/dns-query tls://dot.pub
 [/liulj.com/]https://doh.pub/dns-query tls://dot.pub
 [/liulv.net/]https://doh.pub/dns-query tls://dot.pub
-[/liumapp.com/]https://doh.pub/dns-query tls://dot.pub
 [/liumeinet.com/]https://doh.pub/dns-query tls://dot.pub
 [/liuming.work/]https://doh.pub/dns-query tls://dot.pub
 [/liumuzulin.com/]https://doh.pub/dns-query tls://dot.pub
@@ -60569,7 +60525,6 @@
 [/luohanyu.cc/]https://doh.pub/dns-query tls://dot.pub
 [/luohuedu.net/]https://doh.pub/dns-query tls://dot.pub
 [/luojiaci.net/]https://doh.pub/dns-query tls://dot.pub
-[/luojiadeyi.com/]https://doh.pub/dns-query tls://dot.pub
 [/luojilab.com/]https://doh.pub/dns-query tls://dot.pub
 [/luojiweiye.com/]https://doh.pub/dns-query tls://dot.pub
 [/luokuang.com/]https://doh.pub/dns-query tls://dot.pub
@@ -60664,7 +60619,6 @@
 [/luxuanart.com/]https://doh.pub/dns-query tls://dot.pub
 [/luxuqing.com/]https://doh.pub/dns-query tls://dot.pub
 [/luxurybrandmall.com/]https://doh.pub/dns-query tls://dot.pub
-[/luxurychina.org/]https://doh.pub/dns-query tls://dot.pub
 [/luxurymany.com/]https://doh.pub/dns-query tls://dot.pub
 [/luxuryshopwatch.com/]https://doh.pub/dns-query tls://dot.pub
 [/luxvisions-inno.com/]https://doh.pub/dns-query tls://dot.pub
@@ -61768,7 +61722,6 @@
 [/mantianfei.net/]https://doh.pub/dns-query tls://dot.pub
 [/mantusy.com/]https://doh.pub/dns-query tls://dot.pub
 [/manulife-sinochem.com/]https://doh.pub/dns-query tls://dot.pub
-[/manuscripk.com/]https://doh.pub/dns-query tls://dot.pub
 [/manwahholdings.com/]https://doh.pub/dns-query tls://dot.pub
 [/manxing.net/]https://doh.pub/dns-query tls://dot.pub
 [/manxiu-law.com/]https://doh.pub/dns-query tls://dot.pub
@@ -63977,7 +63930,6 @@
 [/modevol.com/]https://doh.pub/dns-query tls://dot.pub
 [/modian.com/]https://doh.pub/dns-query tls://dot.pub
 [/modianverse.com/]https://doh.pub/dns-query tls://dot.pub
-[/modificatiy.com/]https://doh.pub/dns-query tls://dot.pub
 [/modooplay.com/]https://doh.pub/dns-query tls://dot.pub
 [/modouwangluo.com/]https://doh.pub/dns-query tls://dot.pub
 [/modstart.com/]https://doh.pub/dns-query tls://dot.pub
@@ -67128,7 +67080,6 @@
 [/nndegas.com/]https://doh.pub/dns-query tls://dot.pub
 [/nndims.com/]https://doh.pub/dns-query tls://dot.pub
 [/nndj168.com/]https://doh.pub/dns-query tls://dot.pub
-[/nndjxcl.com/]https://doh.pub/dns-query tls://dot.pub
 [/nndsj.co/]https://doh.pub/dns-query tls://dot.pub
 [/nndssk.com/]https://doh.pub/dns-query tls://dot.pub
 [/nnduyi.com/]https://doh.pub/dns-query tls://dot.pub
@@ -67814,7 +67765,6 @@
 [/nuoshell.com/]https://doh.pub/dns-query tls://dot.pub
 [/nuoshou2023.com/]https://doh.pub/dns-query tls://dot.pub
 [/nuosike.com/]https://doh.pub/dns-query tls://dot.pub
-[/nuoxun.com/]https://doh.pub/dns-query tls://dot.pub
 [/nuoyasite.com/]https://doh.pub/dns-query tls://dot.pub
 [/nuoye.xyz/]https://doh.pub/dns-query tls://dot.pub
 [/nuozhensh.com/]https://doh.pub/dns-query tls://dot.pub
@@ -71380,7 +71330,6 @@
 [/q6u.com/]https://doh.pub/dns-query tls://dot.pub
 [/q88b.net/]https://doh.pub/dns-query tls://dot.pub
 [/q88c.net/]https://doh.pub/dns-query tls://dot.pub
-[/q96bq8m39p.world/]https://doh.pub/dns-query tls://dot.pub
 [/qa114.com/]https://doh.pub/dns-query tls://dot.pub
 [/qacctv.com/]https://doh.pub/dns-query tls://dot.pub
 [/qacn.net/]https://doh.pub/dns-query tls://dot.pub
@@ -72681,7 +72630,6 @@
 [/qjwhzs.com/]https://doh.pub/dns-query tls://dot.pub
 [/qjxgold.com/]https://doh.pub/dns-query tls://dot.pub
 [/qjxns.com/]https://doh.pub/dns-query tls://dot.pub
-[/qjystang.com/]https://doh.pub/dns-query tls://dot.pub
 [/qjzl.com/]https://doh.pub/dns-query tls://dot.pub
 [/qjzyy.com/]https://doh.pub/dns-query tls://dot.pub
 [/qk01.cc/]https://doh.pub/dns-query tls://dot.pub
@@ -75107,7 +75055,6 @@
 [/roudns.com/]https://doh.pub/dns-query tls://dot.pub
 [/rouexdmv.com/]https://doh.pub/dns-query tls://dot.pub
 [/roujiaosuo.com/]https://doh.pub/dns-query tls://dot.pub
-[/roukabz.com/]https://doh.pub/dns-query tls://dot.pub
 [/roule.org/]https://doh.pub/dns-query tls://dot.pub
 [/roundexpo.com/]https://doh.pub/dns-query tls://dot.pub
 [/roundyule.com/]https://doh.pub/dns-query tls://dot.pub
@@ -76076,7 +76023,6 @@
 [/sast.fun/]https://doh.pub/dns-query tls://dot.pub
 [/sast.net/]https://doh.pub/dns-query tls://dot.pub
 [/sat0.net/]https://doh.pub/dns-query tls://dot.pub
-[/satellitestress.st/]https://doh.pub/dns-query tls://dot.pub
 [/satgssb.com/]https://doh.pub/dns-query tls://dot.pub
 [/sator.tech/]https://doh.pub/dns-query tls://dot.pub
 [/satpro.com/]https://doh.pub/dns-query tls://dot.pub
@@ -76522,7 +76468,6 @@
 [/scrsw.net/]https://doh.pub/dns-query tls://dot.pub
 [/scrsy.net/]https://doh.pub/dns-query tls://dot.pub
 [/scrumcn.com/]https://doh.pub/dns-query tls://dot.pub
-[/scs-jianyu.com/]https://doh.pub/dns-query tls://dot.pub
 [/scscms.com/]https://doh.pub/dns-query tls://dot.pub
 [/scsddyf.com/]https://doh.pub/dns-query tls://dot.pub
 [/scsdzxh.org/]https://doh.pub/dns-query tls://dot.pub
@@ -76806,7 +76751,6 @@
 [/sdhydl.com/]https://doh.pub/dns-query tls://dot.pub
 [/sdhynytc.com/]https://doh.pub/dns-query tls://dot.pub
 [/sdhzgs.com/]https://doh.pub/dns-query tls://dot.pub
-[/sdi23.com/]https://doh.pub/dns-query tls://dot.pub
 [/sdiandian.com/]https://doh.pub/dns-query tls://dot.pub
 [/sdiccapital.com/]https://doh.pub/dns-query tls://dot.pub
 [/sdicgdny.com/]https://doh.pub/dns-query tls://dot.pub
@@ -77346,7 +77290,6 @@
 [/senmiaoliuxue.com/]https://doh.pub/dns-query tls://dot.pub
 [/senmiaoschool.com/]https://doh.pub/dns-query tls://dot.pub
 [/senmuse.com/]https://doh.pub/dns-query tls://dot.pub
-[/senorsen.com/]https://doh.pub/dns-query tls://dot.pub
 [/senpian.com/]https://doh.pub/dns-query tls://dot.pub
 [/senra.me/]https://doh.pub/dns-query tls://dot.pub
 [/sense-hk.com/]https://doh.pub/dns-query tls://dot.pub
@@ -77907,7 +77850,6 @@
 [/shanghaivet.com/]https://doh.pub/dns-query tls://dot.pub
 [/shanghaiwater.com/]https://doh.pub/dns-query tls://dot.pub
 [/shanghaiweicon.com/]https://doh.pub/dns-query tls://dot.pub
-[/shanghaixuejia.com/]https://doh.pub/dns-query tls://dot.pub
 [/shanghaiyinyang.com/]https://doh.pub/dns-query tls://dot.pub
 [/shanghaiyk.com/]https://doh.pub/dns-query tls://dot.pub
 [/shanghaiyouxi.com/]https://doh.pub/dns-query tls://dot.pub
@@ -78630,7 +78572,6 @@
 [/shibor.org/]https://doh.pub/dns-query tls://dot.pub
 [/shicai.biz/]https://doh.pub/dns-query tls://dot.pub
 [/shicaidai.com/]https://doh.pub/dns-query tls://dot.pub
-[/shicaizhanlan.com/]https://doh.pub/dns-query tls://dot.pub
 [/shicehao.com/]https://doh.pub/dns-query tls://dot.pub
 [/shichangbu.com/]https://doh.pub/dns-query tls://dot.pub
 [/shicheng6.com/]https://doh.pub/dns-query tls://dot.pub
@@ -85204,6 +85145,7 @@
 [/tegoushe.com/]https://doh.pub/dns-query tls://dot.pub
 [/tegvzpvz.com/]https://doh.pub/dns-query tls://dot.pub
 [/tehang.com/]https://doh.pub/dns-query tls://dot.pub
+[/tehd2r.com/]https://doh.pub/dns-query tls://dot.pub
 [/tehlin-bj.com/]https://doh.pub/dns-query tls://dot.pub
 [/tehub.com/]https://doh.pub/dns-query tls://dot.pub
 [/tehuituan.com/]https://doh.pub/dns-query tls://dot.pub
@@ -85604,7 +85546,6 @@
 [/terminus.io/]https://doh.pub/dns-query tls://dot.pub
 [/terose.com/]https://doh.pub/dns-query tls://dot.pub
 [/terra-master.com/]https://doh.pub/dns-query tls://dot.pub
-[/terrabbs.ink/]https://doh.pub/dns-query tls://dot.pub
 [/terran.tech/]https://doh.pub/dns-query tls://dot.pub
 [/terransforce.com/]https://doh.pub/dns-query tls://dot.pub
 [/terratribes.com/]https://doh.pub/dns-query tls://dot.pub
@@ -88985,7 +88926,6 @@
 [/ukpathway.com/]https://doh.pub/dns-query tls://dot.pub
 [/ukqu.com/]https://doh.pub/dns-query tls://dot.pub
 [/ukrainevisacenter.com/]https://doh.pub/dns-query tls://dot.pub
-[/ukubang.com/]https://doh.pub/dns-query tls://dot.pub
 [/ukui.org/]https://doh.pub/dns-query tls://dot.pub
 [/ukusk12.com/]https://doh.pub/dns-query tls://dot.pub
 [/ukvisacenterd.com/]https://doh.pub/dns-query tls://dot.pub
@@ -96992,7 +96932,6 @@
 [/xintiaogroup.com/]https://doh.pub/dns-query tls://dot.pub
 [/xintiaolv.com/]https://doh.pub/dns-query tls://dot.pub
 [/xintiaoyouxi.com/]https://doh.pub/dns-query tls://dot.pub
-[/xintongwang.com/]https://doh.pub/dns-query tls://dot.pub
 [/xintuan.com/]https://doh.pub/dns-query tls://dot.pub
 [/xintucdn.com/]https://doh.pub/dns-query tls://dot.pub
 [/xintuosoft.com/]https://doh.pub/dns-query tls://dot.pub
@@ -97906,7 +97845,6 @@
 [/xn--zfr164b/]https://doh.pub/dns-query tls://dot.pub
 [/xn--zfru1ggxt.fun/]https://doh.pub/dns-query tls://dot.pub
 [/xn0.cc/]https://doh.pub/dns-query tls://dot.pub
-[/xn121.com/]https://doh.pub/dns-query tls://dot.pub
 [/xna8.com/]https://doh.pub/dns-query tls://dot.pub
 [/xnara.org/]https://doh.pub/dns-query tls://dot.pub
 [/xnb.me/]https://doh.pub/dns-query tls://dot.pub
@@ -98311,7 +98249,6 @@
 [/xuebangsoft.com/]https://doh.pub/dns-query tls://dot.pub
 [/xuebasou.com/]https://doh.pub/dns-query tls://dot.pub
 [/xuebawang.net/]https://doh.pub/dns-query tls://dot.pub
-[/xuecaijie.com/]https://doh.pub/dns-query tls://dot.pub
 [/xuecan.net/]https://doh.pub/dns-query tls://dot.pub
 [/xueche.com/]https://doh.pub/dns-query tls://dot.pub
 [/xuechebu.com/]https://doh.pub/dns-query tls://dot.pub
@@ -100489,7 +100426,6 @@
 [/yigoonet.com/]https://doh.pub/dns-query tls://dot.pub
 [/yigouu.com/]https://doh.pub/dns-query tls://dot.pub
 [/yiguanba.com/]https://doh.pub/dns-query tls://dot.pub
-[/yiguanghuagong.com/]https://doh.pub/dns-query tls://dot.pub
 [/yiguo.com/]https://doh.pub/dns-query tls://dot.pub
 [/yihafo.com/]https://doh.pub/dns-query tls://dot.pub
 [/yihaikerry.net/]https://doh.pub/dns-query tls://dot.pub
@@ -100835,7 +100771,6 @@
 [/yinmaojx.com/]https://doh.pub/dns-query tls://dot.pub
 [/yinmishu.com/]https://doh.pub/dns-query tls://dot.pub
 [/yinning.vip/]https://doh.pub/dns-query tls://dot.pub
-[/yinongtao.com/]https://doh.pub/dns-query tls://dot.pub
 [/yinpiao.com/]https://doh.pub/dns-query tls://dot.pub
 [/yinqiao.com/]https://doh.pub/dns-query tls://dot.pub
 [/yinqiaogroup.com/]https://doh.pub/dns-query tls://dot.pub
@@ -100854,6 +100789,7 @@
 [/yinuoedu.net/]https://doh.pub/dns-query tls://dot.pub
 [/yinuofuli.com/]https://doh.pub/dns-query tls://dot.pub
 [/yinuotech.com/]https://doh.pub/dns-query tls://dot.pub
+[/yinxhu.com/]https://doh.pub/dns-query tls://dot.pub
 [/yinxiang.com/]https://doh.pub/dns-query tls://dot.pub
 [/yinxiangart.com/]https://doh.pub/dns-query tls://dot.pub
 [/yinxianggame.com/]https://doh.pub/dns-query tls://dot.pub
@@ -100907,6 +100843,7 @@
 [/yiqi.com/]https://doh.pub/dns-query tls://dot.pub
 [/yiqi35.com/]https://doh.pub/dns-query tls://dot.pub
 [/yiqi4.com/]https://doh.pub/dns-query tls://dot.pub
+[/yiqiaigc.com/]https://doh.pub/dns-query tls://dot.pub
 [/yiqianbao.com/]https://doh.pub/dns-query tls://dot.pub
 [/yiqianbao.net/]https://doh.pub/dns-query tls://dot.pub
 [/yiqianlian.com/]https://doh.pub/dns-query tls://dot.pub
@@ -104486,6 +104423,7 @@
 [/zen-est.com/]https://doh.pub/dns-query tls://dot.pub
 [/zencheer.com/]https://doh.pub/dns-query tls://dot.pub
 [/zengenti.com/]https://doh.pub/dns-query tls://dot.pub
+[/zengjt.com/]https://doh.pub/dns-query tls://dot.pub
 [/zengjunpeng.com/]https://doh.pub/dns-query tls://dot.pub
 [/zengjunyin.com/]https://doh.pub/dns-query tls://dot.pub
 [/zenglong3d.com/]https://doh.pub/dns-query tls://dot.pub
@@ -106154,7 +106092,6 @@
 [/zhugeculture.com/]https://doh.pub/dns-query tls://dot.pub
 [/zhugefang.com/]https://doh.pub/dns-query tls://dot.pub
 [/zhugeio.com/]https://doh.pub/dns-query tls://dot.pub
-[/zhugejianzhi.com/]https://doh.pub/dns-query tls://dot.pub
 [/zhugexuetang.com/]https://doh.pub/dns-query tls://dot.pub
 [/zhuhai-holitel.com/]https://doh.pub/dns-query tls://dot.pub
 [/zhuhaidutyfree.com/]https://doh.pub/dns-query tls://dot.pub
@@ -107155,6 +107092,7 @@
 [/zjxindongyang.com/]https://doh.pub/dns-query tls://dot.pub
 [/zjxindu.com/]https://doh.pub/dns-query tls://dot.pub
 [/zjxinghe.com/]https://doh.pub/dns-query tls://dot.pub
+[/zjxingyun.xin/]https://doh.pub/dns-query tls://dot.pub
 [/zjxinyun.com/]https://doh.pub/dns-query tls://dot.pub
 [/zjxjrc.com/]https://doh.pub/dns-query tls://dot.pub
 [/zjxlmb.com/]https://doh.pub/dns-query tls://dot.pub
